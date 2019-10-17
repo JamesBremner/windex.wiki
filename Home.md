@@ -6,6 +6,8 @@
 
 [**button**](https://github.com/JamesBremner/windex/wiki/button)  a widget that user can click to initiate an action
 
+[**editbox**](https://github.com/JamesBremner/windex/wiki/editbox)  a widget where user can enter text
+
 
 
 
