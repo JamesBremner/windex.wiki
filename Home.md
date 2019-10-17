@@ -10,6 +10,13 @@
 
 [**choice**](https://github.com/JamesBremner/windex/wiki/choice) a widget where user can select a text option
 
+[**propertyGrid**](https://github.com/JamesBremner/windex/wiki/propertyGrid) a collection of widgets where user can edit name-value pairs.
+
+**inputBox** a popup window where user can enter values for name-value pairs
+
+**msgbox** a popup window displaying a text
+
+**filebox** a popup window where user can browse folders and select a file.
 
 
 
