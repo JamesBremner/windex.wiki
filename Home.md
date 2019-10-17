@@ -4,7 +4,7 @@
 
 [**label**](https://github.com/JamesBremner/windex/wiki/label)   a widget that displays a text
 
-button  a widget that user can click to initiate an action
+[**button**](https://github.com/JamesBremner/windex/wiki/button)  a widget that user can click to initiate an action
 
 
 
