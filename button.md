@@ -20,3 +20,9 @@ A widget that user can click to initiate an action
         ..code...
     });
 ```
+
+`void move( const std::vector<int>& v )` locate and size.  v specifies left, top, width, height in pixels
+
+`void text( const std::string& t )` specify text to be displayed
+
+`eventhandler& events()` get reference to eventhandler ( used to register code to execute when button is clicked )
