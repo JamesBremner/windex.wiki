@@ -1,6 +1,6 @@
 [**windex**](https://github.com/JamesBremner/windex/wiki/windex)  the gui framework used to create and manage gui elements
 
-window  a top level window
+[**window**](https://github.com/JamesBremner/windex/wiki/window)  a top level window
 
 button  a widget that user can click to initiate an action
 
