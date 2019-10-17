@@ -14,3 +14,7 @@ A widget that displays a text
     lbA.move( {20, 20, 100, 30 } );
     lbA.text("A:");
 ```
+
+`void move( const std::vector<int>& v )` locate and size.  v specifies left, top, width, height in pixels
+
+`void text( const std::string& t )` specify text to be displayed
