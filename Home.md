@@ -8,6 +8,9 @@
 
 [**editbox**](https://github.com/JamesBremner/windex/wiki/editbox)  a widget where user can enter text
 
+[**choice**](https://github.com/JamesBremner/windex/wiki/choice) a widget where user can select a text option
+
+
 
 
 
