@@ -1,0 +1,54 @@
+A collection of widgets where user can edit name-value pairs.
+
+# Demo code
+
+```C++
+    // reference the windex gui framework
+    windex& W = windex::get();
+
+    // construct top level window
+    window& form = W.MakeWindow();
+    form.move({ 50,50,400,400});
+    form.text("A windex property grid");
+
+    propertyGrid pg( form );
+    pg.move( { 50,50, 200, 0});
+    pg.labelWidth( 50 );
+    pg.bgcolor( 0xFFA0A0 );
+    pg.string( "A", "72" );
+    pg.string( "B", "4600" );
+    pg.choice( "Choose", { "X", "Y", "Z"} );
+
+    // display a button
+    button& btn = W.make<button>( form );
+    btn.move( {20, 150, 150, 30 } );
+    btn.text( "Show values entered" );
+
+    // popup a message box when button is clicked
+    // showing the values entered
+    btn.events().click([&]
+    {
+        std::string msg =
+        "A is " + pg.value("A") +
+        ", B is " + pg.value("B") +
+        ", choice is " + pg.value("Choose");
+        msgbox(
+            form,
+            msg );
+    });
+
+    form.showModal();
+```
+
+# Methods
+
+`void move( const std::vector<int>& v )` locate and size.  v specifies left, top, width, height in pixels
+
+`void labelWidth( int w )` specify width of label column in pixels
+
+`void string( const std::string& name, const std::string& value )` Add a name name-value pair where user can edit value string
+
+`void choice( const std::string& name, const std::vector<std::string>& choice )` Add a name-value pair where the user can select between string option for the value
+
+`std::string value( const std::string& name )` returns value of name
+
