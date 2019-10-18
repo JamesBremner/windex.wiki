@@ -6,6 +6,10 @@
 
 [**button**](https://github.com/JamesBremner/windex/wiki/button)  a widget that user can click to initiate an action
 
+**checkbox** a widget where user can click to set status on or off
+
+**radiobutton** a widget where user can click to select one of a set of options
+
 [**editbox**](https://github.com/JamesBremner/windex/wiki/editbox)  a widget where user can enter text
 
 [**choice**](https://github.com/JamesBremner/windex/wiki/choice) a widget where user can select a text option
