@@ -18,7 +18,7 @@
 
 [**propertyGrid**](https://github.com/JamesBremner/windex/wiki/propertyGrid) a collection of widgets where user can edit name-value pairs.
 
-**inputBox** a popup window where user can enter values for name-value pairs
+[**inputBox**](https://github.com/JamesBremner/windex/wiki/inputBox) a popup window where user can enter values for name-value pairs
 
 **msgbox** a popup window displaying a text
 
