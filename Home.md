@@ -4,6 +4,8 @@
 
 **panel** A widget that holds other widgets
 
+**groupBox** A panel displaying a title and box around contents
+
 [**label**](https://github.com/JamesBremner/windex/wiki/label)   a widget that displays a text
 
 [**button**](https://github.com/JamesBremner/windex/wiki/button)  a widget that user can click to initiate an action
