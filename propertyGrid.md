@@ -48,7 +48,7 @@ A collection of widgets where user can edit name-value pairs.
 
 `void string( const std::string& name, const std::string& value )` Add a name name-value pair where user can edit value string
 
-`void choice( const std::string& name, const std::vector<std::string>& choice )` Add a name-value pair where the user can select between string option for the value
+`void choice( const std::string& name, const std::vector<std::string>& choice )` Add a name-value pair where the user can select between string options for the value
 
 `std::string value( const std::string& name )` returns value of name
 
