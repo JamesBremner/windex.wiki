@@ -14,7 +14,7 @@
 
 **checkbox** a widget where user can click to set status on or off
 
-**radiobutton** a widget where user can click to select one of a set of options
+[**radiobutton**](https://github.com/JamesBremner/windex/wiki/radiobutton) a widget where user can click to select one of a set of options
 
 [**editbox**](https://github.com/JamesBremner/windex/wiki/editbox)  a widget where user can enter text
 
