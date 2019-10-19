@@ -28,6 +28,8 @@
 
 **filebox** a popup window where user can browse folders and select a file.
 
+[**shapes**](https://github.com/JamesBremner/windex/wiki/shapes) Draw shapes ( lines, rectangles, ... )
+
 
 
 
