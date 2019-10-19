@@ -1,8 +1,6 @@
 Draw shapes
 
 ```C++
-void drawDemo()
-{
     // reference the windex gui framework
     windex& W = windex::get();
 
