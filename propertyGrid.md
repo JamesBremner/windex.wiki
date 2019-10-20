@@ -62,6 +62,8 @@ A collection of widgets where user can edit name-value pairs.
 
 `void labelWidth( int w )` specify width of label column in pixels
 
+`void update()` force every property label to be redrawn, used if window resizing does not update labels correctly
+
 `void string( const std::string& name, const std::string& value )` Add a name name-value pair where user can edit value string
 
 `void choice( const std::string& name, const std::vector<std::string>& choice )` Add a name-value pair where the user can select between string options for the value
