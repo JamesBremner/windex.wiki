@@ -54,6 +54,8 @@ A collection of widgets where user can edit name-value pairs.
     form.showModal();
 ```
 
+<img src="https://github.com/JamesBremner/windex/blob/master/doc/propertygrid.png" alt="propertygrid"></a>
+
 # Methods
 
 `void move( const std::vector<int>& v )` locate and size.  v specifies left, top, width, height in pixels
