@@ -3,6 +3,9 @@ A collection of widgets where user can edit name-value pairs.
 # Demo code
 
 ```C++
+    #include "wex.h"
+    #include "propertygrid.h"
+
     // reference the windex gui framework
     windex& W = windex::get();
 
