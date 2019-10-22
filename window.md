@@ -15,3 +15,5 @@ The first top level window created is assumed to be the application window - the
 `void move( const std::vector<int>& v )` locate and size the window.  v specifies left, top, width, height in pixels
 
 `void text( const std::string& t )` specify title for window
+
+'void scroll()` add scroll bars
