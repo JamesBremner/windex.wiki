@@ -16,4 +16,4 @@ The first top level window created is assumed to be the application window - the
 
 `void text( const std::string& t )` specify title for window
 
-'void scroll()` add scroll bars
+`void scroll()` add scroll bars
