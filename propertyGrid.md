@@ -72,5 +72,7 @@ A collection of widgets where user can edit name-value pairs.
 
 `void category( const std::string& name )` Add a category, which will group the following properties under a heading with the name of the category
 
+`void expand( const std::string name, bool fexpand = true )` Expand or collapse the properties in a category
+
 `std::string value( const std::string& name )` returns value of name
 
