@@ -1,4 +1,4 @@
-[**windex**](https://github.com/JamesBremner/windex/wiki/windex)  the gui framework used to create and manage gui elements
+[**factory**](https://github.com/JamesBremner/windex/wiki/factory)  Constructing windows and widgets.
 
 [**window**](https://github.com/JamesBremner/windex/wiki/window)  a top level window
 
