@@ -36,7 +36,7 @@
 
 [**shapes**](https://github.com/JamesBremner/windex/wiki/shapes) Draw shapes ( lines, rectangles, ... )
 
-#Events
+# Events
 
 [**events**](https://github.com/JamesBremner/windex/wiki/events) Handle clicks on widgets
 
