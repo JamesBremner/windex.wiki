@@ -15,12 +15,8 @@ int main()
 
     form.events().draw([&]( PAINTSTRUCT& ps )
     {
-            DrawText(
-                ps.hdc,
-                "hello world",
-                -1,
-                &ps.rcPaint,
-                DT_NOCLIP);
+            wex::shapes S( ps );
+            S.text( "hello world", ps.rcPaint );
     });
 
     // show the application
