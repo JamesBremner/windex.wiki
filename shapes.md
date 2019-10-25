@@ -1,11 +1,9 @@
 Draw shapes
 
 ```C++
-    // reference the windex gui framework
-    windex& W = windex::get();
 
     // construct top level  window
-    window& form = W.MakeWindow();
+    window& form = wex::topWindow();
     form.move({ 50,50,400,400});
     form.text("A windex draw demo");
 
