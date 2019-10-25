@@ -1,4 +1,8 @@
+# Factory
+
 [**factory**](https://github.com/JamesBremner/windex/wiki/factory)  Constructing windows and widgets.
+
+# Windows & Widgets
 
 [**window**](https://github.com/JamesBremner/windex/wiki/window)  a top level window
 
@@ -28,7 +32,11 @@
 
 **filebox** a popup window where user can browse folders and select a file.
 
+# Drawing
+
 [**shapes**](https://github.com/JamesBremner/windex/wiki/shapes) Draw shapes ( lines, rectangles, ... )
+
+#Events
 
 [**events**](https://github.com/JamesBremner/windex/wiki/events) Handle clicks on widgets
 
