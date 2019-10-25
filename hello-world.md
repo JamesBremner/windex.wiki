@@ -9,7 +9,7 @@ int main()
     using namespace wex;
 
     // construct top level application window
-    window& form = wex::topWindow();
+    wex::gui& form = wex::topWindow();
     form.move({ 50,50,400,400});
     form.text("Hello world from windex");
 
