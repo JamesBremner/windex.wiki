@@ -22,7 +22,9 @@
 
 [**editbox**](https://github.com/JamesBremner/windex/wiki/editbox)  a widget where user can enter text
 
-[**choice**](https://github.com/JamesBremner/windex/wiki/choice) a widget where user can select a text option
+[**choice**](https://github.com/JamesBremner/windex/wiki/choice) a widget where user can select from a dropdown list of  options
+
+[**menu**](https://github.com/JamesBremner/windex/wiki/menu) user selects from a list of options
 
 [**propertyGrid**](https://github.com/JamesBremner/windex/wiki/propertyGrid) a collection of widgets where user can edit name-value pairs.
 
