@@ -26,6 +26,8 @@
 
 [**menu**](https://github.com/JamesBremner/windex/wiki/menu) user selects from a list of options
 
+[**menubar**](https://github.com/JamesBremner/windex/wiki/menubar)  a horizontal bar at the top of window with menu items.
+
 [**propertyGrid**](https://github.com/JamesBremner/windex/wiki/propertyGrid) a collection of widgets where user can edit name-value pairs.
 
 [**inputBox**](https://github.com/JamesBremner/windex/wiki/inputBox) a popup window where user can enter values for name-value pairs
