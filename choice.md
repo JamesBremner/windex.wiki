@@ -33,6 +33,12 @@ A widget where user can select a text option
 
 `void move( const std::vector<int>& v )` locate and size.  v specifies left, top, width, height in pixels
 
-`void add( const std::string& s )` add an option
+## add
+`void add( const std::string& s )` 
 
-`std::string SelectedText()` return selected text
+add an option
+
+## SelectedText
+`std::string SelectedText()` 
+
+return selected text
