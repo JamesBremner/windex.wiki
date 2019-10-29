@@ -3,7 +3,7 @@ Draw shapes
 ```C++
 
     // construct top level  window
-    wex::gui& form = wex::topWindow();
+    wex::gui& form = wex::windex::topWindow();
     form.move({ 50,50,400,400});
     form.text("A windex draw demo");
 
