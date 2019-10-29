@@ -1,22 +1,19 @@
 A widget where user can select a text option
 
 ```C++
-    // reference the windex gui framework
-    windex& W = windex::get();
-
     // construct top level  window
-    window& form = W.MakeWindow();
+    gui& form = wex::windex::topWindow();
     form.move({ 50,50,400,400});
     form.text("A windex combobox");
 
     // display combobox
-    choice& cb = W.make<choice>( form );
+    choice& cb = wex::make<choice>( form );
     cb.move({20, 50, 150, 130 });
     cb.add("Alpha");
     cb.add("Beta");
 
     // display a button
-    button& btn = W.make<button>( form );
+    button& btn = wex::make<button>( form );
     btn.move( {20, 150, 150, 30 } );
     btn.text( "Show values selected" );
     btn.events().click([&]
@@ -27,6 +24,8 @@ A widget where user can select a text option
     });
 
     form.show();
+
+    form.run();
 ```
 
 # Methods
