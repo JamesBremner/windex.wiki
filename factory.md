@@ -2,7 +2,7 @@ Constructing windows and widgets.
 
 To make a new top level window
 
-    wex::gui& form = wex::topWindow();
+    wex::gui& form = wex::windex::topWindow();
 
 The first call constructs the application winow, which, when it is closed, will quit the application
 
