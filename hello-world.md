@@ -7,7 +7,7 @@ Complete sample code for a hello world application
 int main()
 {
     // construct top level application window
-    wex::gui& form = wex::windex::topWindow();
+    wex::gui& form = wex::maker::make();
     form.move({ 50,50,400,400});
     form.text("Hello world from windex");
 
@@ -21,7 +21,7 @@ int main()
     form.show();
 
     //Pass the control of the application to the windows message queue.
-    form.run()
+    form.run();
 
     return 0;
 }
