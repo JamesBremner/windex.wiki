@@ -14,7 +14,7 @@ int main()
     form.events().draw([&]( PAINTSTRUCT& ps )
     {
             wex::shapes S( ps );
-            S.text( "hello world", ps.rcPaint );
+            S.text( "hello world", {50,50,50,25} );
     });
 
     // show the application
