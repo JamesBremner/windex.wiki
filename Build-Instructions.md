@@ -9,7 +9,7 @@ Here are the high level steps:
 
 1.  - Set your IDE to use the v11.2 g++ compiler installed in the previous step.  ( I recommend using VSCODE - there are several VSCODE project files that you can use in the repository.  In this case, you must add the compiler folder ( `..\msys64\mingw64\bin `) to your path )
 
-1. - Download the v1.78 boost libraries to folder `code_ext/boost/boost1_78` from https://www.boost.org/users/history/version_1_78_0.html  ( No build is required, because this is also a header only library. )
+1. - Download the v1.84 boost libraries to folder `code_ext/boost/boost-1_84_0` from https://www.boost.org/users/history/version_1_84_0.html  ( No build is required, because this is also a header only library. )
 
 1.  - Run the makefile.  To build the basic demo application `code\windex\build\vscode>mingw32-make -f simple_demo_makefile.txt`
 
